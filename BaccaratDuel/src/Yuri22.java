@@ -11,11 +11,11 @@ final class Yuri22 extends Jogador {
 
     @Override
     String modificaRegra() {
-        return "Pode apostar até 3 pontos em cada rodada.";
+        return "Pode apostar até 4 pontos em cada rodada.";
     }
 
     @Override
     int limiteAposta() {
-        return 3;
+        return 4;
     }
 }

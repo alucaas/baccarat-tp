@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="822" viewBox="0 101 1400 822" role="img" aria-labelledby="titulo">
+<title id="titulo">Baccarat Duel · Antes</title>
+<defs><marker id="triangulo" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="9" markerHeight="9" orient="auto"><path d="M1 1 L13 7 L1 13 Z" fill="#ffffff" stroke="#000000" stroke-width="1.3" /></marker><marker id="seta" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="8" markerHeight="8" orient="auto"><path d="M2 2 L13 7 L2 12" fill="none" stroke="#000000" stroke-width="1.5" /></marker><marker id="diamante" viewBox="0 0 18 14" refX="16" refY="7" markerWidth="10" markerHeight="9" orient="auto-start-reverse"><path d="M2 7 L9 1 L16 7 L9 13 Z" fill="#000000" stroke="#000000" /></marker></defs>
+<rect width="1400" height="1000" fill="#ffffff" />
+<path d="M349 180 H383 V370 H405" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#seta)" />
+<path d="M663 345 V275" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#triangulo)" />
+<path d="M405 434 H334" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#seta)" />
+<path d="M405 520 H371 V591 H334" fill="none" stroke="#000000" stroke-width="2" marker-start="url(#diamante)" />
+<path d="M185 688 V732" fill="none" stroke="#000000" stroke-width="2" marker-start="url(#diamante)" />
+<path d="M815 463 H910" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#seta)" />
+<path d="M761 752 V711 H1266 V752 M1024 752 V711" fill="none" stroke="#000000" stroke-width="2" />
+<path d="M1132 711 V532" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#triangulo)" />
+<g><title>BaccaratDuel</title><rect x="46" y="127" width="303" height="112" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="197.5" y="168" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">BaccaratDuel</text>
+<path d="M46 196 h303" stroke="#000000" stroke-width="1" /><text x="59" y="216" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal" text-decoration="underline">+ main(String[]): void</text>
+</g>
+<g><title>Jogo</title><rect x="480" y="123" width="350" height="152" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="655.0" y="148" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">«interface»</text>
+<text x="655.0" y="171" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Jogo</text>
+<path d="M480 192 h350" stroke="#000000" stroke-width="1" /><text x="493" y="212" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal" font-style="italic">+ iniciarJogo(): ArrayList&lt;Jogador&gt;</text>
+<text x="493" y="232" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal" font-style="italic">+ jogarTurno(Jogador): void</text>
+<text x="493" y="252" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal" font-style="italic">+ jogoAcabou(): boolean</text>
+</g>
+<g><title>JogoBaccarat</title><rect x="405" y="345" width="410" height="207" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="610.0" y="370" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">{final}</text>
+<text x="610.0" y="393" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">JogoBaccarat</text>
+<path d="M405 414 h410" stroke="#000000" stroke-width="1" /><text x="418" y="434" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">− jogadores: ArrayList&lt;Jogador&gt; {final}</text>
+<text x="418" y="454" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">− baralho: Baralho</text>
+<path d="M405 469 h410" stroke="#000000" stroke-width="1" /><text x="418" y="489" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">+ iniciarJogo(): ArrayList&lt;Jogador&gt;</text>
+<text x="418" y="509" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">+ jogarTurno(Jogador): void</text>
+<text x="418" y="529" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">~ pontuacao(): void</text>
+</g>
+<g><title>Jogador</title><rect x="910" y="345" width="443" height="187" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="1131.5" y="370" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">«abstract»</text>
+<text x="1131.5" y="393" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" font-style="italic" text-anchor="middle">Jogador</text>
+<path d="M910 414 h443" stroke="#000000" stroke-width="1" /><text x="923" y="434" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">− nome: String {final}</text>
+<text x="923" y="454" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">− pontos: int</text>
+<path d="M910 469 h443" stroke="#000000" stroke-width="1" /><text x="923" y="489" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">~ pensarEstrategia(Entrada): void</text>
+<text x="923" y="509" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal" font-style="italic">~ contarHistoria(): void</text>
+</g>
+<g><title>Entrada</title><rect x="40" y="334" width="294" height="147" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="187.0" y="359" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">{final}</text>
+<text x="187.0" y="382" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Entrada</text>
+<path d="M40 403 h294" stroke="#000000" stroke-width="1" /><text x="53" y="423" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">− scanner: Scanner {final}</text>
+<path d="M40 438 h294" stroke="#000000" stroke-width="1" /><text x="53" y="458" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">~ lerInteiro(String, int, int): int</text>
+</g>
+<g><title>Baralho</title><rect x="40" y="541" width="294" height="147" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="187.0" y="566" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">{final}</text>
+<text x="187.0" y="589" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Baralho</text>
+<path d="M40 610 h294" stroke="#000000" stroke-width="1" /><text x="53" y="630" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">− cartas: Carta[] {final}</text>
+<path d="M40 645 h294" stroke="#000000" stroke-width="1" /><text x="53" y="665" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">~ sortearCarta(): Carta</text>
+</g>
+<g><title>Carta</title><rect x="40" y="732" width="294" height="147" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="187.0" y="757" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">{final}</text>
+<text x="187.0" y="780" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Carta</text>
+<path d="M40 801 h294" stroke="#000000" stroke-width="1" /><text x="53" y="821" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">− valor: int {final}</text>
+<path d="M40 836 h294" stroke="#000000" stroke-width="1" /><text x="53" y="856" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">~ getValor(): int</text>
+</g>
+<g><title>Valentina</title><rect x="650" y="752" width="221" height="112" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="760.5" y="777" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">{final}</text>
+<text x="760.5" y="800" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Valentina</text>
+<path d="M650 821 h221" stroke="#000000" stroke-width="1" /><text x="663" y="841" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">~ calcularPerda(int): int</text>
+</g>
+<g><title>HudsonAmorim</title><rect x="890" y="752" width="280" height="112" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="1030.0" y="777" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">{final}</text>
+<text x="1030.0" y="800" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">HudsonAmorim</text>
+<path d="M890 821 h280" stroke="#000000" stroke-width="1" /><text x="903" y="841" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">~ espiarCarta(Entrada, Carta): void</text>
+</g>
+<g><title>Yuri22</title><rect x="1178" y="752" width="175" height="112" fill="#ffffff" stroke="#000000" stroke-width="1" />
+<text x="1265.5" y="777" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" text-anchor="middle">{final}</text>
+<text x="1265.5" y="800" fill="#000000" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">Yuri22</text>
+<path d="M1178 821 h175" stroke="#000000" stroke-width="1" /><text x="1191" y="841" fill="#000000" font-family="Menlo, Consolas, monospace" font-size="12" font-weight="normal">~ limiteAposta(): int</text>
+</g>
+</svg>
